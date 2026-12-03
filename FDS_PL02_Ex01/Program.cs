@@ -1,0 +1,1 @@
+﻿Console.WriteLine("N (1 a 50): > ")
